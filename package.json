@@ -55,7 +55,7 @@
         "eslint-plugin-regexp": "3.0.0",
         "eslint-plugin-vue": "10.7.0",
         "globals": "17.3.0",
-        "happy-dom": "20.4.0",
+        "happy-dom": "20.8.9",
         "playwright-core": "1.58.1",
         "prettier": "3.8.1",
         "typescript": "5.9.3",
