@@ -35,7 +35,7 @@
         "dotenv": "^17.2.3",
         "nprogress": "0.2.0",
         "nuxt": "4.3.0",
-        "nuxt-og-image": "^5.1.13",
+        "nuxt-og-image": "^6.2.5",
         "pinia": "3.0.4",
         "tailwindcss": "4.1.18",
         "zod": "4.3.6"
